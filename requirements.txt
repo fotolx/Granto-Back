@@ -1,0 +1,11 @@
+asgiref==3.8.1
+Django==5.1.4
+django-fsm-2==4.0.0
+django-fsm-2-admin==2.0.1
+psycopg==3.2.3
+psycopg-binary==3.2.3
+python-dotenv==1.0.1
+sqlparse==0.5.2
+typing_extensions==4.12.2
+tzdata
+django-admin-sortable2==2.2.8

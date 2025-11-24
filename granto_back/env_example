@@ -1,0 +1,8 @@
+# This file must be renamed to .env
+SECRET_KEY = 'Secret key'
+DEBUG = True
+DBNAME = 'db name'
+DBUSER = 'db user'
+PASSWORD = 'db password'
+HOST = '0.0.0.0'
+PORT = 5432
